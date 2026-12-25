@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>☀ Weather Dashboard</h1>
+            <p>Check live weather conditions around the world</p>
+        </header>
+
+        <form id="form" class="search-box">
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city name..."
+                autocomplete="off"
+            >
+            <button type="submit" id="searchBtn">
+                Search
+            </button>
+        </form>
+
+        <p id="status" role="status" aria-live="polite"></p>
+
+        <section id="weatherSection" hidden>
+
+            <div class="current-card">
+                <h2 id="cityName"></h2>
+                <p id="currentDate"></p>
+
+                <div class="weather-icon" id="currentIcon"></div>
+
+                <h1 id="temperature"></h1>
+
+                <h3 id="condition"></h3>
+            </div>
+
+            <h2 class="forecast-heading">5-Day Forecast</h2>
+
+            <div id="forecast" class="forecast-grid"></div>
+
+        </section>
+
+        <footer>
+            <p>Live Weather Dashboard | Powered by Open-Meteo</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

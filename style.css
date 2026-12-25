@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #153677, #4e85c5);
+    min-height: 100vh;
+    padding: 30px 15px;
+    color: #fff;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    width: 65%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #ffca28;
+    color: #222;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #ffb300;
+}
+
+.search-box button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#status {
+    min-height: 25px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.current-card {
+    background: rgba(255,255,255,0.16);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 18px;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 500px;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px;
+}
+
+#temperature {
+    font-size: 55px;
+    margin: 10px;
+}
+
+.forecast-heading {
+    margin: 30px 0 20px;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.forecast-card {
+    background: rgba(255,255,255,0.16);
+    border-radius: 12px;
+    padding: 20px 10px;
+}
+
+.forecast-icon {
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.forecast-card p {
+    margin: 8px 0;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    color: #e0e0e0;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 650px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .forecast-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .current-card {
+        padding: 20px;
+    }
+}
